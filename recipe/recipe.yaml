@@ -33,6 +33,13 @@ tests:
       python_version:
         - ${{ python_min }}.*
         - "*"
+  - requirements:
+      run:
+        - pip
+        - python ${{ python_min }}.*
+    script:
+      - pip check
+      - pyjson5 --help
 
 about:
   homepage: https://pypi.org/project/json5/
